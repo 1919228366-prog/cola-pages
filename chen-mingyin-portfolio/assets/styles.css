@@ -376,11 +376,20 @@ h2{
   transition:color .3s ease,gap .3s ease;
 }
 .card:hover .card__more{color:var(--pink);gap:16px}
-.card:nth-child(n+2){grid-column:span 2}
+.card:nth-child(n+2){grid-column:span 3}
 .card:first-child{grid-column:span 6;flex-direction:row}
 .card:first-child .card__media{flex:1.25;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line-2);min-height:360px}
 .card:first-child .card__body{flex:1;justify-content:center;padding:clamp(26px,3vw,44px)}
 .card:nth-child(n+2) .card__media{aspect-ratio:4/3}
+
+/* 小红书案例：竖版截图在 4:3 卡片里取上半部（人物），弹窗里完整显示 */
+.card--xhs .card__media img{object-position:50% 18%}
+.card__stat{
+  position:absolute;right:14px;top:12px;z-index:2;
+  font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;
+  color:var(--ink);background:rgba(8,8,10,.72);border:1px solid var(--pink-line);
+  padding:5px 9px;backdrop-filter:blur(6px);
+}
 
 /* =========================================================
    advantages
